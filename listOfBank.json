@@ -1,0 +1,658 @@
+{
+    "banks": [
+    {
+    "name": "ABBEY MORTGAGE BANK",
+    "code": "070010"
+    },
+    {
+    "name": "ACCESS BANK PLC",
+    "code": "044"
+    },
+    {
+    "name": "AccessMobile",
+    "code": "323"
+    },
+    {
+    "name": "ACCION MICROFINANCE BANK",
+    "code": "090134"
+    },
+    {
+    "name": "ADDOSSER MICROFINANCE BANK",
+    "code": "090160"
+    },
+    {
+    "name": "AG MORTGAGE BANK PLC",
+    "code": "100028"
+    },
+    {
+    "name": "AL",
+    "code": "090133"
+    },
+    {
+    "name": "AMJU UNIQUE MICROFINANCE BANK",
+    "code": "090180"
+    },
+    {
+    "name": "AMML MFB",
+    "code": "090116"
+    },
+    {
+    "name": "ASO SAVINGS AND LOANS",
+    "code": "401"
+    },
+    {
+    "name": "BAINES CREDIT MFB",
+    "code": "51229"
+    },
+    {
+    "name": "Boctrust Microfinance Bank",
+    "code": "090117"
+    },
+    {
+    "name": "BOWEN MICROFINANCE BANK",
+    "code": "090148"
+    },
+    {
+    "name": "BRENT MORTGAGE BANK",
+    "code": "070015"
+    },
+    {
+    "name": "CELLULANT",
+    "code": "317"
+    },
+    {
+    "name": "CEMCS MICROFINANCE BANK",
+    "code": "090154"
+    },
+    {
+    "name": "CENTRAL BANK OF NIGERIA",
+    "code": "001"
+    },
+    {
+    "name": "ChamsMobile",
+    "code": "303"
+    },
+    {
+    "name": "CIT MICROFINANCE BANK",
+    "code": "090144"
+    },
+    {
+    "name": "Citibank Nigeria LTD",
+    "code": "023"
+    },
+    {
+    "name": "CONSUMER MICROFINANCE BANK",
+    "code": "090130"
+    },
+    {
+    "name": "CONTEC GLOBAL INFOTECH LIMITED (NOWNOW)",
+    "code": "100032"
+    },
+    {
+    "name": "Coronation Merchant Bank",
+    "code": "559"
+    },
+    {
+    "name": "Covenant",
+    "code": "551"
+    },
+    {
+    "name": "CREDIT AFRIQUE MICROFINANCE BANK",
+    "code": "090159"
+    },
+    {
+    "name": "DAYLIGHT MICROFINANCE BANK",
+    "code": "090167"
+    },
+    {
+    "name": "DIAMOND BANK PLC",
+    "code": "063"
+    },
+    {
+    "name": "Eartholeum",
+    "code": "302"
+    },
+    {
+    "name": "ECOBANK NIGERIA PLC",
+    "code": "050"
+    },
+    {
+    "name": "EcoMobile",
+    "code": "307"
+    },
+    {
+    "name": "EKONDO MICROFINANCE BANK",
+    "code": "562"
+    },
+    {
+    "name": "EMPIRE TRUST BANK",
+    "code": "090114"
+    },
+    {
+    "name": "eTranzact",
+    "code": "306"
+    },
+    {
+    "name": "FAST MICROFINANCE BANK",
+    "code": "090179"
+    },
+    {
+    "name": "FBN Mortgages Limited",
+    "code": "413"
+    },
+    {
+    "name": "FBNMobile",
+    "code": "309"
+    },
+    {
+    "name": "FBNQuest Merchant Bank Limited",
+    "code": "060002"
+    },
+    {
+    "name": "FET",
+    "code": "314"
+    },
+    {
+    "name": "FFS MICROFINANCE BANK",
+    "code": "090153"
+    },
+    {
+    "name": "FIDELITY BANK PLC",
+    "code": "070"
+    },
+    {
+    "name": "Fidelity Mobile",
+    "code": "318"
+    },
+    {
+    "name": "FidFund MFB",
+    "code": "090126"
+    },
+    {
+    "name": "FINATRUST MICROFINANCE BANK",
+    "code": "608"
+    },
+    {
+    "name": "FIRST BANK OF NIGERIA PLC",
+    "code": "011"
+    },
+    {
+    "name": "FIRST CITY MONUMENT BANK PLC",
+    "code": "214"
+    },
+    {
+    "name": "FIRST ROYAL MICROFINANCE BANK",
+    "code": "090164"
+    },
+    {
+    "name": "FLUTTERWAVE TECHNOLOGY SOLUTIONS LIMITED",
+    "code": "110002"
+    },
+    {
+    "name": "Fortis Microfinance Bank",
+    "code": "308"
+    },
+    {
+    "name": "FSDH MERCHANT BANK LIMIT",
+    "code": "601"
+    },
+    {
+    "name": "GATEWAY MORTGAGE BANK",
+    "code": "070009"
+    },
+    {
+    "name": "Globus Bank",
+    "code": "000027"
+    },
+    {
+    "name": "GOWANS MFB",
+    "code": "090122"
+    },
+    {
+    "name": "GREENBANK MICROFINANCE BANK",
+    "code": "090178"
+    },
+    {
+    "name": "GTMobile",
+    "code": "315"
+    },
+    {
+    "name": "Guaranty Trust Bank",
+    "code": "058"
+    },
+    {
+    "name": "Haggai Mortgage Bank Limited",
+    "code": "070017"
+    },
+    {
+    "name": "HASAL MICROFINANCE BANK",
+    "code": "090121"
+    },
+    {
+    "name": "Hedonmark",
+    "code": "324"
+    },
+    {
+    "name": "HERITAGE BANK",
+    "code": "030"
+    },
+    {
+    "name": "HIGHSTREET MICROFINANCE BANK",
+    "code": "090175"
+    },
+    {
+    "name": "IBILE MFB",
+    "code": "090118"
+    },
+    {
+    "name": "IMPERIAL HOMES MORTGAGE BANK",
+    "code": "415"
+    },
+    {
+    "name": "INFINITY MICROFINANCE BANK",
+    "code": "090157"
+    },
+    {
+    "name": "INFINITY TRUST MORTGAGE BANK",
+    "code": "070016"
+    },
+    {
+    "name": "Innovectives Kesh",
+    "code": "100029"
+    },
+    {
+    "name": "Intellifin",
+    "code": "100027"
+    },
+    {
+    "name": "JAIZ BANK PLC",
+    "code": "301"
+    },
+    {
+    "name": "JUBILEE LIFE MORTGAGE BANK",
+    "code": "402"
+    },
+    {
+    "name": "KEYSTONE BANK",
+    "code": "082"
+    },
+    {
+    "name": "KongaPay",
+    "code": "100025"
+    },
+    {
+    "name": "Kuda",
+    "code": "090267"
+    },
+    {
+    "name": "LAGOS BUILDING INVESTMENT COMPANY",
+    "code": "070012"
+    },
+    {
+    "name": "MALACHY MICROFINANCE BANK",
+    "code": "090174"
+    },
+    {
+    "name": "Microcred Microfinance Bank Nigeria Ltd",
+    "code": "090136"
+    },
+    {
+    "name": "MICROVIS MICROFINANCE BANK",
+    "code": "090113"
+    },
+    {
+    "name": "Mkudi",
+    "code": "313"
+    },
+    {
+    "name": "MONEY TRUST MICROFINANCE BANK",
+    "code": "090129"
+    },
+    {
+    "name": "MoneyBox",
+    "code": "325"
+    },
+    {
+    "name": "MUTUAL TRUST MICROFINANCE BANK",
+    "code": "090151"
+    },
+    {
+    "name": "NDIORAH MICROFINANCE BANK",
+    "code": "090128"
+    },
+    {
+    "name": 
+
+    "New Prudential Bank",
+    "code": "561"
+    },
+    {
+    "name": 
+
+    "NIGERIA INTERBANK SETTLEMENT SYSTEM",
+    "code": "907"
+    },
+    {
+    "name": 
+
+    "NIP Virtual Bank",
+    "code": "999"
+    },
+    {
+    "name": 
+
+    "NOVA MERCHANT BANK LTD",
+    "code": "060003"
+    },
+    {
+    "name": 
+
+    "NPF Microfinance Bank",
+    "code": "552"
+    },
+    {
+    "name": 
+
+    "OHAFIA MFB",
+    "code": "090119"
+    },
+    {
+    "name": 
+
+    "OKPOGA MICROFINANCE BANK",
+    "code": "090161"
+    },
+    {
+    "name": 
+
+    "Omoluabi Savings and Loans Plc",
+    "code": "606"
+    },
+    {
+    "name": 
+
+    "ONE FINANCE",
+    "code": "100026"
+    },
+    {
+    "name": 
+
+    "PAGA",
+    "code": "327"
+    },
+    {
+    "name": 
+
+    "Page MFBank",
+    "code": "560"
+    },
+    {
+    "name": "PALMPAY",
+    "code": "100033"
+    },
+    {
+    "name": 
+
+    "PARALLEX MFB",
+    "code": "526"
+    },
+    {
+    "name": 
+
+    "Parkway",
+    "code": "311"
+    },
+    {
+    "name": 
+
+    "PayAttitude Online",
+    "code": "329"
+    },
+    {
+    "name": 
+
+    "PAYCOM",
+    "code": "305"
+    },
+    {
+    "name": 
+
+    "PECANTRUST MICROFINANCE BANK",
+    "code": "090137"
+    },
+    {
+    "name": 
+
+    "Personal Trust Microfinance Bank",
+    "code": "090135"
+    },
+    {
+    "name": 
+
+    "PETRA MICROFINANCE BANK",
+    "code": "090165"
+    },
+    {
+    "name": 
+
+    "PLATINUM MORTGAGE BANK",
+    "code": "070013"
+    },
+    {
+    "name": 
+
+    "POLARIS BANK LTD (SKYE BANK PLC)",
+    "code": "076"
+    },
+    {
+    "name": 
+
+    "PROVIDUS BANK",
+    "code": "101"
+    },
+    {
+    "name": 
+
+    "RAHAMA MICROFINANCE BANK",
+    "code": "090170"
+    },
+    {
+    "name": 
+
+    "RAND MERCHANT BANK",
+    "code": "502"
+    },
+    {
+    "name": 
+
+    "REGENT MFB",
+    "code": "090125"
+    },
+    {
+    "name": 
+
+    "RELIANCE MICROFINANCE BANK",
+    "code": "090173"
+    },
+    {
+    "name": 
+
+    "RICHWAY MICROFINANCE BANK",
+    "code": "090132"
+    },
+    {
+    "name": 
+
+    "ROLEZ MICROFINANCE BANK",
+    "code": "090405"
+    },
+    {
+    "name": 
+
+    "Safetrust Mortgage bank",
+    "code": "403"
+    },
+    {
+    "name": 
+
+    "SAGAMU MICROFINANCE BANK LTD",
+    "code": "090140"
+    },
+    {
+    "name": 
+
+    "SEED CAPITAL MICROFINANCE BANK",
+    "code": "609"
+    },
+    {
+    "name": 
+
+    "Sparkle Microfinance Bank",
+    "code": "51310"
+    },
+    {
+    "name": 
+
+    "STANBIC IBTC BANK PLC",
+    "code": "221"
+    },
+    {
+    "name": 
+
+    "STANBIC MOBILEMONEY",
+    "code": "304"
+    },
+    {
+    "name": 
+
+    "STANDARD CHARTERED BANK NIGERIA LTD",
+    "code": "068"
+    },
+    {
+    "name": 
+
+    "STERLING BANK PLC",
+    "code": "232"
+    },
+    {
+    "name": 
+
+    "Sterling Mobile",
+    "code": "326"
+    },
+    {
+    "name": 
+
+    "SunTrust Bank",
+    "code": "100"
+    },
+    {
+    "name": 
+
+    "TCF",
+    "code": "090115"
+    },
+    {
+    "name": 
+
+    "TeasyMobile",
+    "code": "319"
+    },
+    {
+    "name": 
+
+    "TRIDENT MICROFINANCE BANK",
+    "code": "090146"
+    },
+    {
+    "name": 
+
+    "TRUSTBOND MORTGAGE BANK",
+    "code": "523"
+    },
+    {
+    "name": 
+
+    "UNION BANK OF NIGERIA PLC",
+    "code": "032"
+    },
+    {
+    "name": 
+
+    "UNITED BANK FOR AFRICA PLC",
+    "code": "033"
+    },
+    {
+    "name": 
+
+    "UNITY BANK PLC",
+    "code": "215"
+    },
+    {
+    "name": 
+
+    "Verite Microfinance Bank",
+    "code": "090123"
+    },
+    {
+    "name": 
+
+    "VFD MICROFINANCE BANK",
+    "code": "090110"
+    },
+    {
+    "name": 
+
+    "VISA MICROFINANCE BANK",
+    "code": "090139"
+    },
+    {
+    "name": 
+
+    "Visual ICT",
+    "code": "328"
+    },
+    {
+    "name": 
+
+    "VTNetworks",
+    "code": "320"
+    },
+    {
+    "name": 
+
+    "WEMA BANK PLC",
+    "code": "035"
+    },
+    {
+    "name": 
+
+    "WETLAND MFB",
+    "code": "090120"
+    },
+    {
+    "name": 
+
+    "XSLNCE Microfinance Bank",
+    "code": "090124"
+    },
+    {
+    "name": 
+
+    "YES MICROFINANCE BANK",
+    "code": "090142"
+    },
+    {
+    "name": 
+
+    "ZENITH BANK PLC",
+    "code": "057"
+    },
+    {
+    "name": 
+
+    "ZenithMobile",
+    "code": "322"
+    }
+
+]}
