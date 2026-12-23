@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Connection</title>
+</head>
+<body>
+    
+    <script src="https://code.jquery.com/jquery-3.7.0.min.js" integrity="sha256-2Pmvv0kuTBOenSvLm6bvfBSSHrUJ+3A7x6P5Ebd07/g=" crossorigin="anonymous"></script>
+
+    <script>
+
+        $.ajax({
+            url: 'https://kuda-openapi.kuda.com/v2/Account/GetToken',
+            method: 'POST',
+            headers: {
+                'Content-Type': 'application/json'
+            },
+            data: JSON.stringify({
+                email: 'you@example.com',
+                apiKey: "YOUR_KUDA_API_KEY" // Replace with your actual API key
+            }),
+            success: function(response) {
+                // Handle the successful API response
+                // console.log(response);
+
+                // Random number generator
+                function generateRandomNumbers(count) {
+                    var numbers = [];
+                    for (var i = 0; i < count; i++) {
+                        numbers.push(Math.floor(Math.random() * 100)); // Adjust the range as needed
+                    }
+                    return numbers;
+                }
+                var randomNumbers = generateRandomNumbers(7);
+                // End of Random Number generator
+
+                
+                var accessToken = response;
+                $.ajax({
+                    url: 'https://kuda-openapi.kuda.com/v2.1', // Replace with your API endpoint URL
+                    method: 'POST', // Change to the appropriate HTTP method (GET, POST, etc.)
+                    headers: {
+                        'Accept': 'application/json',
+                        'Content-Type': 'application/json',
+                        'Authorization': 'Bearer ' + accessToken
+                    },
+                    data: JSON.stringify(
+                        // {
+                        //     "serviceType": "BANK_LIST",
+                        //     "requestRef": ''+Math.floor(Math.random() * 1000000)
+                        // }
+
+
+                        // {
+                        //     serviceType: "MAIN_ACCOUNT_BULK_PAYMENT",
+                        //     requestRef: ''+Math.floor(Math.random() * 1000000),
+                        //     // Data: {
+                        //     //     beneficiaryAccountNumber: "0000000000",
+                        //     // }
+                        //     data: {
+                        //         ClientAccountNumber: "0000000000",
+                        //         TrackingReference: '2889983',
+                        //         TotalAmount: 150000,
+                        //         NotificationEmail: "you@example.com",
+                        //         narration: "Negative test",
+                        //         BeneficiaryPaymentData: [
+                        //             {
+                        //                 accountNumber: "0000000000",
+                        //                 AmountInKobo: 150000,
+                        //                 FeeAmountInKobo: 10,
+                        //                 DestinationAccountName: "Account Name",
+                        //                 bankCode: "999129",
+                        //                 Narration: "School fees",
+                        //                 nameEnquirySessionId: "NA"
+                        //             }
+                        //         ]
+                        //     }
+                        // }
+
+                        // {
+                        //     "serviceType": "MAIN_ACCOUNT_BULK_PAYMENT",
+                        //     "requestRef": 'ee'+Math.floor(Math.random() * 1000000),
+                        //     "data": {
+                        //         "ClientAccountNumber": "0000000000",
+                        //         "TrackingReference": 2889983,
+                        //         "TotalAmount": 150000,
+                        //         "NotificationEmail": "mailto:you@example.com",
+                        //         "narration": "Negative test",
+                        //         "BeneficiaryPaymentData": [
+                        //             {
+                        //                 "accountNumber": "0000000000",
+                        //                 "AmountInKobo": 150000,
+                        //                 "FeeAmountInKobo": 10,
+                        //                 "DestinationAccountName": "Account Name",
+                        //                 "bankCode": "100033",
+                        //                 "Narration": "School fees",
+                        //                 "nameEnquirySessionId": "NA"
+                        //             }
+                        //         ]
+                        //     }
+                        // }
+
+                        // {
+                        //     "serviceType": "BULK_PAYMENT_TSQ",
+                        //     "requestRef": "ee161114"
+                        // }
+
+                        // {
+                        //     "serviceType": "MAIN_ACCOUNT_BULK_PAYMENT",
+                        //     "requestRef": 'bms-'+Math.floor(Math.random() * 1000000),
+                        //     "data": {
+                        //         "ClientAccountNumber": "0000000000",
+                        //         // "TrackingReference": 123456,
+                        //         "TotalAmount": 10000,
+                        //         "NotificationEmail": "you@example.com",
+                        //         "narration": "Test API",
+                        //         "BeneficiaryPaymentData": [
+                        //             {
+                        //                 "accountNumber": "0000000000",
+                        //                 "AmountInKobo": 10000,
+                        //                 "FeeAmountInKobo": 10,
+                        //                 "DestinationAccountName": 'Account Name',
+                        //                 "bankCode": '000013',
+                        //                 "Narration": "BMS",
+                        //                 "nameEnquirySessionId": "NA"
+                        //             }
+                        //         ]
+                        //     }
+                        // }
+
+                        
+                        {
+                            "serviceType": "BANK_LIST",
+                            "requestRef": ''+Math.floor(Math.random() * 1000000)
+                        }
+
+
+                    )
+                    ,
+                    success: function(response) {
+                        console.log(response);
+                        const typedString = "Kuda";
+
+                        // Convert the typed string to lowercase
+                        const lowerCaseTypedString = typedString.toLowerCase();
+
+                        // Check if the lowercase typed string is contained in any of the bank names
+                        const isSimilar = response.data.banks.some(bank => bank.bankName.toLowerCase().includes(lowerCaseTypedString));
+
+                        // Print the result
+                        console.log(isSimilar); // true
+
+                        // If it is similar, return the bank code
+                        if (isSimilar) {
+                        const bank = response.data.banks.find(bank => bank.bankName.toLowerCase().includes(lowerCaseTypedString));
+                        // return bank.bankCode;
+                        console.log(bank.bankCode)
+                        } else {
+                        return null;
+                        }
+                        // // Handle the successful API response
+                        // function searchBank(bankName) {
+                        //     for (let i = 0; i < response.data.banks.length; i++) {
+                        //         if (response.data.banks[i].bankName.includes(bankName)) {
+                        //             return response.data.banks[i].bankCode;
+                        //         }
+                        //     }
+
+                        //     return null;
+                        // }
+
+                        // const bankCode = searchBank("GTB");
+                        // if(bankCode){
+                        //     $.ajax({
+                        //         url: 'https://kuda-openapi-uat.kudabank.com/v2.1', // Replace with your API endpoint URL
+                        //         method: 'POST', // Change to the appropriate HTTP method (GET, POST, etc.)
+                        //         headers: {
+                        //             'Accept': 'application/json',
+                        //             'Content-Type': 'application/json',
+                        //             'Authorization': 'Bearer ' + accessToken
+                        //         },
+                        //         data: JSON.stringify(
+                        //             {
+                        //                 "serviceType": "BULK_NAME_ENQUIRY",
+                        //                 "requestRef": ''+Math.floor(Math.random() * 1000000),
+                        //                 "Data": [
+                        //                     {
+                        //                         "AccountNumber": "0000000000",
+                        //                         "BankCode": ''+bankCode
+                        //                     }
+                        //                 ]
+                        //             }
+                        //         ),
+                        //         success: function(response) {
+                        //             // Handle the successful API response
+                        //             //Check if the account number and bank code returned successful value
+                        //             if(response.message === 'Request successful.'){
+                        //                 //Check if the record is found
+                        //                 if(response.data.beneficiaries[0].responseMessage === 'Record found.'){
+                        //                     // console.log(response.data.beneficiaries[0].accountName);
+                        //                     //function to handle the similarity between the names
+                        //                     function calculateStringSimilarity(str1, str2) {
+                        //                         // Convert the strings to lowercase.
+                        //                         str1 = str1.toLowerCase();
+                        //                         str2 = str2.toLowerCase();
+
+                        //                         // Create a set of all the characters in the first string.
+                        //                         const charSet1 = new Set(str1.split(""));
+
+                        //                         // Create a set of all the characters in the second string.
+                        //                         const charSet2 = new Set(str2.split(""));
+
+                        //                         // Calculate the intersection of the two sets.
+                        //                         const intersection = new Set([...charSet1].filter(char => charSet2.has(char)));
+
+                        //                         // Calculate the union of the two sets.
+                        //                         const union = new Set([...charSet1, ...charSet2]);
+
+                        //                         // Calculate the similarity score.
+                        //                         const similarityScore = intersection.size / union.size;
+
+                        //                         return similarityScore;
+                        //                     }
+
+                        //                     const str1 = response.data.beneficiaries[0].accountName;
+                        //                     const str2 = "User Kuda";
+
+                        //                     const similarityScore = calculateStringSimilarity(str1, str2);// 0 is no similarity and 1 is perfect similarity
+
+
+                        //                     if (similarityScore > 0.4){
+                        //                         console.log(similarityScore); 
+                        //                         //Make the BULK API call
+                        //                         $.ajax({
+                        //                             url: 'https://kuda-openapi-uat.kudabank.com/v2.1', // Replace with your API endpoint URL
+                        //                             method: 'POST', // Change to the appropriate HTTP method (GET, POST, etc.)
+                        //                             headers: {
+                        //                                 'Accept': 'application/json',
+                        //                                 'Content-Type': 'application/json',
+                        //                                 'Authorization': 'Bearer ' + accessToken
+                        //                             },
+                        //                             data: JSON.stringify(
+                        //                                 {
+                        //                                     "serviceType": "VIRTUAL_ACCOUNT_BULK_PAYMENT",
+                        //                                     "requestRef": 'bms-'+Math.floor(Math.random() * 1000000),
+                        //                                     "data": {
+                        //                                         "ClientAccountNumber": "0000000000",
+                        //                                         "TrackingReference": 2889983,
+                        //                                         "TotalAmount": 120,
+                        //                                         "NotificationEmail": "mailto:you@example.com",
+                        //                                         "narration": "Negative test",
+                        //                                         "BeneficiaryPaymentData": [
+                        //                                             {
+                        //                                                 "accountNumber": "0000000000",
+                        //                                                 "AmountInKobo": 120,
+                        //                                                 "FeeAmountInKobo": 10,
+                        //                                                 "DestinationAccountName": response.data.beneficiaries[0].accountName,
+                        //                                                 "bankCode": ''+bankCode,
+                        //                                                 "Narration": "BMS",
+                        //                                                 "nameEnquirySessionId": "NA"
+                        //                                             }
+                        //                                         ]
+                        //                                     }
+                        //                                 }
+                        //                             ),
+                        //                             success: function(response) {
+                        //                                 // Handle the successful API response
+                        //                                 if (response.message === 'Request successful.'){
+                        //                                     const requestReference = response.requestReference;
+                        //                                     const responseCode = response.responseCode;
+                        //                                     $.ajax({
+                        //                                         url: 'https://kuda-openapi-uat.kudabank.com/v2.1', // Replace with your API endpoint URL
+                        //                                         method: 'POST', // Change to the appropriate HTTP method (GET, POST, etc.)
+                        //                                         headers: {
+                        //                                             'Accept': 'application/json',
+                        //                                             'Content-Type': 'application/json',
+                        //                                             'Authorization': 'Bearer ' + accessToken
+                        //                                         },
+                        //                                         data: JSON.stringify(
+                        //                                             {
+                        //                                                 "serviceType": "BULK_PAYMENT_TSQ",
+                        //                                                 "requestRef": requestReference
+                        //                                             }
+                        //                                         ),
+                        //                                         success: function(response) {
+                        //                                             // Handle the successful API response
+                        //                                             console.log(response);
+                        //                                         },
+                        //                                         error: function(xhr, status, error) {
+                        //                                             // Handle the API request error
+                        //                                             console.log('Error:', error);
+                        //                                         }
+                        //                                     });
+                        //                                 }
+                        //                             },
+                        //                             error: function(xhr, status, error) {
+                        //                                 // Handle the API request error
+                        //                                 console.log('Error:', error);
+                        //                             }
+                        //                         });
+
+                        //                     }
+
+
+
+                        //                 }
+                        //             }
+                        //             // console.log(response);
+
+                        //         },
+                        //         error: function(xhr, status, error) {
+                        //             // Handle the API request error
+                        //             console.log('Error:', error);
+                        //         }
+                        //     });
+
+                        // }
+                        
+                    },
+                    error: function(xhr, status, error) {
+                        // Handle the API request error
+                        console.log('Error:', error);
+                    }
+                });
+            },
+            error: function(xhr, status, error) {
+                // Handle the API request error
+                console.log('Error:', error);
+            }
+
+        });
+
+
+
+    </script>
+
+</body>
+</html>

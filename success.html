@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Connection</title>
+</head>
+<body>
+    
+    <script src="https://code.jquery.com/jquery-3.7.0.min.js" integrity="sha256-2Pmvv0kuTBOenSvLm6bvfBSSHrUJ+3A7x6P5Ebd07/g=" crossorigin="anonymous"></script>
+
+    <script type="text/javascript" src="crypto-js.js"></script>
+    <script>
+        var burl = 'https://api.binance.com';
+        var endPoint = '/sapi/v1/c2c/orderMatch/getUserOrderDetail';
+        var dataQueryString = 'recvWindow=20000&timestamp=' + Date.now();
+
+        var keys = {
+        'akey' : 'YOUR_BINANCE_API_KEY',
+        'skey' : 'YOUR_BINANCE_SECRET_KEY'
+        };
+
+        var adOrderNo = '0000000000'; // Replace with the actual adOrderNo value
+
+        
+        var signature = CryptoJS.HmacSHA256(dataQueryString, keys['skey']).toString(CryptoJS.enc.Hex);
+
+        $.ajax({
+            url: burl + endPoint + '?' + dataQueryString + '&signature=' + signature,
+        method: 'POST',
+        headers: {
+            'X-MBX-APIKEY': keys['akey'],
+            'clientType': 'Personal',
+            'x-user-id': 'YOUR_BINANCE_USER_ID',
+            'Content-Type': 'application/json'
+        },
+        data: JSON.stringify({
+            'adOrderNo': adOrderNo
+        }),
+        contentType: 'application/json',
+        success: function(response) {
+            // Handle the successful API response
+            console.log(response);
+        },
+        error: function(xhr, status, error) {
+            // Handle the API request error
+            console.log('Error:', error);
+        }
+        });
+
+    </script>
+</body>
+</html>

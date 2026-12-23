@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Connection</title>
+</head>
+<body>
+    
+    <script src="https://code.jquery.com/jquery-3.7.0.min.js" integrity="sha256-2Pmvv0kuTBOenSvLm6bvfBSSHrUJ+3A7x6P5Ebd07/g=" crossorigin="anonymous"></script>
+
+    <script type="text/javascript" src="crypto-js.js"></script>
+    <script>
+        // var burl = 'https://api.binance.com';
+        // var endPoint = '/sapi/v1/c2c/orderMatch/listUserOrderHistory';
+        // var dataQueryString = 'recvWindow=20000&timestamp=' + Date.now();
+
+        // var keys = {
+        // 'akey' : 'YOUR_BINANCE_API_KEY',
+        // 'skey' : 'YOUR_BINANCE_SECRET_KEY'
+        // };
+
+        // var signature = CryptoJS.HmacSHA256(dataQueryString, keys['skey']).toString(CryptoJS.enc.Hex);
+
+        // $.ajax({
+        // url: burl + endPoint + '?' + dataQueryString + '&signature=' + signature,
+        // method: 'GET',
+        // headers: {
+        //     'X-MBX-APIKEY': keys['akey']
+        // },
+        // success: function(response) {
+        //     // Handle the successful API response
+        //     console.log(response);
+        // },
+        // error: function(xhr, status, error) {
+        //     // Handle the API request error
+        //     console.log('Error:', error);
+        // }
+        // });
+
+
+
+
+        // var burl = 'https://api.binance.com';
+        // var endPoint = '/api/v3/account';
+        // var dataQueryString = 'recvWindow=20000&timestamp=' + Date.now();
+
+        // var keys = {
+        // 'akey' : 'YOUR_BINANCE_API_KEY',
+        // 'skey' : 'YOUR_BINANCE_SECRET_KEY'
+        // };
+
+        // var signature = CryptoJS.HmacSHA256(dataQueryString, keys['skey']).toString(CryptoJS.enc.Hex);
+        // var ourRequest = new XMLHttpRequest();
+
+        // var url = burl + endPoint + '?' + dataQueryString + '&signature=' + signature;
+        // ourRequest.open('GET', url, true);
+        // ourRequest.setRequestHeader('X-MBX-APIKEY', keys['akey']);
+        // ourRequest.onload = function() { // Fix: Use 'onload' instead of 'onLoad'
+        //     ourData = JSON.parse(ourRequest.responseText);
+        //     console.log(ourData);
+        // };
+        // ourRequest.send();
+
+
+        var burl = 'https://api.binance.com';
+        var endPoint = '/sapi/v1/c2c/ads/listWithPagination';
+        var dataQueryString = 'recvWindow=20000&timestamp=' + Date.now();
+
+        var keys = {
+        'akey' : 'YOUR_BINANCE_API_KEY',
+        'skey' : 'YOUR_BINANCE_SECRET_KEY'
+        };
+
+        // var requestBody = {
+        //     "advNo": "string",
+        //     "advStatus": 0,
+        //     "asset": "string",
+        //     "classify": "string",
+        //     "endDate": "2019-08-24T14:15:22Z",
+        //     "fiatUnit": "string",
+        //     "inDeal": 0,
+        //     "order": "string",
+        //     "page": 0,
+        //     "rows": 0,
+        //     "sort": "string",
+        //     "startDate": "2019-08-24T14:15:22Z",
+        //     "tradeType": "string"
+        // };
+
+        var requestBody = {
+            "advStatus": 0,
+            "asset": "USDT",
+            "endDate": "2023-10-03T14:15:22Z",
+            "inDeal": 0,
+            "page": 1,
+            "rows": 10,
+            "sort": "desc",
+            "startDate": "2023-01-01T00:00:00Z",
+            "tradeType": "BUY"
+        };
+
+        var signature = CryptoJS.HmacSHA256(dataQueryString, keys['skey']).toString(CryptoJS.enc.Hex);
+
+        $.ajax({
+            url: burl + endPoint + '?' + dataQueryString + '&signature=' + signature,
+            method: 'POST',
+            headers: {
+                'X-MBX-APIKEY': keys['akey'],
+                'clientType': 'Personal'
+            },
+            data: JSON.stringify(requestBody),
+            contentType: 'application/json',
+            success: function(response) {
+                // Handle the successful API response
+                console.log(response);
+            },
+            error: function(xhr, status, error) {
+                // Handle the API request error
+                console.log('Error:', error);
+            }
+        });
+
+
+
+
+        // $.ajax({
+        // url: burl + endPoint,
+        // method: 'GET',
+        // headers: {
+        //     'X-MBX-APIKEY': keys['akey']
+        // },
+        // success: function(response) {
+        //     // Handle the successful API response
+        //     console.log(response);
+        // },
+        // error: function(xhr, status, error) {
+        //     // Handle the API request error
+        //     console.log('Error:', error);
+        // }
+        // });
+
+
+
+    </script>
+</body>
+</html>
